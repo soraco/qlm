@@ -544,7 +544,6 @@
   * [QLM still shows Demo even after activating your purchased license](faq/qlm-still-shows-demo-even-after-activating-your-purchased-license.md)
   * [Registering the QLM Dlls for VB6, Office and non .NET apps](faq/registering-the-qlm-dlls-for-vb6-office-and-non-.net-apps.md)
   * [StoreKeys options](faq/storekeys-options.md)
-  * [QLM Pricing](faq/qlm-pricing.md)
   * [What Operating Systems does Quick License Manager support?](faq/what-operating-systems-does-quick-license-manager-support.md)
   * [Can a user back date their computer to run an trial version?](faq/can-a-user-back-date-their-computer-to-run-an-trial-version.md)
   * [StoreKeys and ReadKeys](faq/storekeys-and-readkeys.md)
