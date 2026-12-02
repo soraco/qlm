@@ -4,7 +4,7 @@
 
 Retrieves a list of licenses from the License Server. The result set can be filtered and paginated, and returned in either XML or JSON format.
 
-To call this function, you must set the `enableGetLicensesHttp` server property to `true`.
+To call this function, you must set the `enableGetLicensesHttp` [server property ](https://docs.soraco.co/docs/qlm-license-server/server-properties)to `true`.
 
 You should never call this function from within the application. GetLicensesHttp should be called from systems that cannot be intercepted by your client such as your website, your own server, or your back-office systems. This function **requires** user/password authentication and cannot be called without password protection. Depending on your server configuration (`getLicensesHttpRequiresStrictAuthentication`), a valid authentication token may also be required.
 
