@@ -210,6 +210,7 @@
     * [Trial Registration Method](self-help-customer-site/qlmcustomersite-qlm-self-help/trial-registration-method.md)
     * [License Information Page](self-help-customer-site/qlmcustomersite-qlm-self-help/license-information-page.md)
     * [Email Licenses Page](self-help-customer-site/qlmcustomersite-qlm-self-help/email-licenses-page.md)
+    * [Reset Password Page](self-help-customer-site/qlmcustomersite-qlm-self-help/reset-password-page.md)
   * [Generate a trial key from your web site](how-to/how-to-generate-a-trial-key-from-your-web-site.md)
   * [Restrict trial requests](self-help-customer-site/how-to-restrict-trial-requests.md)
   * [Hide the URL arguments to QlmCustomerSite pages](how-to/how-to-hide-the-url-arguments-to-qlmcustomersite-pages.md)
