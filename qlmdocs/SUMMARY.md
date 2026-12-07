@@ -443,6 +443,7 @@
   * [Automated License Deactivation](how-to/automated-license-deactivation.md)
   * [How to check enabled features of ILicenseInfo](how-to/how-to-check-enabled-features-of-ilicenseinfo.md)
   * [How to change the location where license information is stored](how-to/how-to-change-the-location-where-license-information-is-stored.md)
+  * [How to configure a scheduled task that blocks IP addresses](how-to/how-to-configure-a-scheduled-task-that-blocks-ip-addresses.md)
   * [How to receive an email notification when an event occurs](how-to/how-to-receive-an-email-notification-when-an-event-occurs.md)
 * [❔ FAQ](faq/README.md)
   * [How do I change the license binding to a different identifier?](faq/how-do-i-change-the-license-binding-to-a-different-identifier.md)
