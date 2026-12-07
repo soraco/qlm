@@ -42,11 +42,14 @@ Next, we need to create a scheduled task that triggers the search and blocks the
   * Search: QLM.EventLog.Pattern
   * Run Every: 60 minutes
   * On the Block IPs tab, set the following fields:
+    * Check the Enable Block IPs checkbox
     * Max IPs per event: 1
     * Check "server notes"
     * Sprcify the mail server and recipients
     * Set the email template to: Vendor.BlockedIPs
     * Add your own IP addresses to the White List of IPs to avoid being blocked
+
+<figure><img src="../.gitbook/assets/image (123).png" alt=""><figcaption></figcaption></figure>
 
 With the configuration above, the task will run every 60 minutes. If the search criteria are met, the IPs that were detected are blocked. Since MaxIPs per event is set to 1, QLM will block just one IP every time the task is executed. This is to avoid blocking too many IPs if your criteria are not narrow enough. Additionally, when IPs are blocked the following actions are taken:
 
