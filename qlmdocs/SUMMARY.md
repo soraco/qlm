@@ -128,6 +128,7 @@
   * [Email Templates](email-framework/email-templates/README.md)
     * [How to create email templates with your own editor and upload them to the server](email-framework/email-templates/how-to-create-email-templates-with-your-own-editor-and-upload-them-to-the-server.md)
     * [External Email Templates](email-framework/email-templates/external-email-templates.md)
+    * [How to import email template](email-framework/email-templates/how-to-import-email-template.md)
     * [Which variables are available in an email template?](email-framework/email-templates/which-variables-are-available-in-an-email-template.md)
   * [Email Notifications](email-framework/email-notifications/README.md)
     * [How to automatically email customers their license key using Scheduled Tasks](email-framework/email-notifications/how-to-automatically-email-customers-their-license-key-using-scheduled-tasks.md)
