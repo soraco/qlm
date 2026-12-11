@@ -25,6 +25,7 @@ Quick License Manager (QLM) v21 introduces new features as well as server securi
 * **QLM Customer Site, email templates:** Email templates are now loaded from the database only. Loading email templates from a physical file on the server is no longer supported. This affects:
   * The QLM Trial Registration page and method.
   * The email template used to reset a password.
+* **QLM Customer Site, Register API call:** For security reasons, the QlmCustomerSite/Register method now requires authentication by default. Authentication is performed by specifying the `is_vendor`, `is_user`, and `is_pwd` arguments similarly to most HTTP API calls. For more details about QLM's basic authentication, [click here](https://docs.soraco.co/docs/how-to/how-to-define-the-user-password-associated-to-an-ecommerce-provider). You can revert back to the previous non authenticated approach by setting the server property customerSite/`registrationMethodRequiresAuthentication` to `false`.
 
 ## New Features
 
