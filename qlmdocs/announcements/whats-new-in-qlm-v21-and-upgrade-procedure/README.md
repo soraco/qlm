@@ -161,7 +161,7 @@ Once the QLM v21 server components are installed, you **must upgrade the databas
 14. Right mouse click QlmCustomerPortalNetCore /qlm-portal-app and select Convert to Application. When prompted to Add the Application, set the Application Pool to QlmCustomerPortalNetCore
 15. Once the License Server is updated, start the QLM Management Console, go to Sites and click on Upgrade Database Schema.
 
-<figure><img src="../.gitbook/assets/image (66).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (66).png" alt=""><figcaption></figcaption></figure>
 
 #### Redirection from old URL to new URL
 
@@ -187,7 +187,7 @@ You must then update the legacy QlmLicenseServer\web.config as follows (note tha
 
 **Important**: when redirecting from an old License server to a v21 license server, the old license server and the v21 license server must use the same Application Pool.
 
-<figure><img src="../.gitbook/assets/image (67).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (67).png" alt=""><figcaption></figcaption></figure>
 
 #### PayPal Integration
 
