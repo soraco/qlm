@@ -18,7 +18,7 @@ To regenerate the XML settings file:
 * Launch the QLM Management Console
 * Go to the Protect Your Application wizard
 * Step to the "Customize the Look & Feel..." page
-* Set the QlmCustomerSiteUrl and QlmLicenseServerUrl properties to your own URLs
+* Set the QlmCustomerSiteUrl (QLM Self Help) and QlmLicenseServerUrl (Primary License Server) properties to your own URLs
 * Then click Next, save the files and deploy the new XML file with your application
 
 Important: Do not forget to update your application to reference the QLM v21 binaries (QlmLicenseLib.dll, QlmLicenseWizard.exe)
