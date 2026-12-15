@@ -7,7 +7,7 @@ To create a Paypal Buy Now button that connects to QLM, generates a license key 
 * In the **Notifications** section, locate the **Instant payment notifications** section
 * Click **Update**
 * Click **Choose IPN Settings**
-* In the **Notification URL** field, enter (update the URL to point to your QLM License Server): [https://qlm3.net/qlmdemo/qlmLicenseServer/qlmpaypalipn.aspx](https://qlm3.net/qlmdemo/qlmLicenseServer/qlmpaypalipn.aspx)
+* In the **Notification URL** field, enter (update the URL to point to your QLM License Server): [https://qlm3.net/qlmdemo/qlmLicenshttps://qlm4.net/Qlm/QlmLicenseServerNetCore/api/v1/PayPalIpn/notifyeServer/qlmpaypalipn.aspx](https://qlm4.net/Qlm/QlmLicenseServerNetCore/api/v1/PayPalIpn/notify)
 * Check the option Receive IPN messages (Enabled)
 * Click Save
 
