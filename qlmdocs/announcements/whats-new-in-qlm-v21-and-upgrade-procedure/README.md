@@ -10,7 +10,9 @@ Quick License Manager (QLM) v21 introduces new features as well as server securi
 &#x20;**QLM v21 requires a License Server upgrade.** We strongly recommend that all customers upgrade to this version to benefit from the security fixes. See the Upgrade Procedure below.&#x20;
 {% endhint %}
 
-## Important Changes in v21
+{% hint style="info" %}
+If you are migrating from QLM v1x to QLM v21 directly (bypassing v20), please review the [QLM v20 Release notes ](https://docs.soraco.co/docs/announcements/whats-new-in-qlm-v20-and-upgrade-procedure)for v20 regarding URL updates and new server and client requirements.
+{% endhint %}
 
 #### Security
 
@@ -26,6 +28,8 @@ Quick License Manager (QLM) v21 introduces new features as well as server securi
   * The QLM Trial Registration page and method.
   * The email template used to reset a password.
 * **QLM Customer Site, Register API call:** For security reasons, the QlmCustomerSite/Register method now requires authentication by default. Authentication is performed by specifying the `is_vendor`, `is_user`, and `is_pwd` arguments similarly to most HTTP API calls. For more details about QLM's basic authentication, [click here](https://docs.soraco.co/docs/how-to/how-to-define-the-user-password-associated-to-an-ecommerce-provider). You can revert back to the previous non authenticated approach by setting the server property customerSite/`registrationMethodRequiresAuthentication` to `false`.
+
+If you are&#x20;
 
 ## New Features
 
