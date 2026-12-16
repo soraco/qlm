@@ -20,7 +20,7 @@ The QLM License Server must be installed in the cloud so that it is accessible t
 The system requirements for the QLM License Server are:
 
 * Windows 2012 R2 server or higher.
-* [.NET 10 Hosting Bundle ](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)10.0.5 or greater
+* [.NET 10 Hosting Bundle ](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)10.0.14 or greater - **make sure you select "Hosting Bundle".**
 * Microsoft SQL Server Database (any edition including the free SQL Server Express)
 * [Microsoft OLE DB Driver for SQL Server v19](https://learn.microsoft.com/en-us/sql/connect/oledb/download-oledb-driver-for-sql-server?view=sql-server-ver17)
 * [Visual C++ Redistributables for x86 and x64 (for Visual Studio 2017)](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170)
