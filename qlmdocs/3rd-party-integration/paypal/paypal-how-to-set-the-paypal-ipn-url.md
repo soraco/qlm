@@ -11,7 +11,7 @@ To configure the Paypal IPN to point to the QLM License Server.
 * In the **Notifications** section, locate the **Instant payment notifications** section
 * Click **Update**
 * Click **Choose IPN Settings**
-* In the **Notification URL** field, enter (update the URL to point to your QLM License Server): [https://qlm4.net/Qlm/QlmLicenseServerNetCore/api/v1/PayPalIpn/notify](https://qlm4.net/Qlm/QlmLicenseServerNetCore/api/v1/PayPalIpn/notify)
+* In the **Notification URL** field, enter (update the URL to point to your QLM License Server): [https://qlm4.net/QlmDemo/QlmLicenseServerNetCore/api/PayPalIpn/notify](https://qlm4.net/QlmDemo/QlmLicenseServerNetCore/api/PayPalIpn/notify)
 * Check the option Receive IPN messages (Enabled)
 * Click Save
 
@@ -27,7 +27,7 @@ To configure the Paypal IPN to point to the QLM License Server.
 * Check the **Add advanced variables** checkbox (see the screenshot below)
 * Add the following in the advanced section (update the URL to point to your QLM License Server) and enter a new line containing the following&#x20;
   * address\_override=1&#x20;
-  * notify\_url=[https://qlm3.net/qlmdemo/qlmLicenseServer/qlmpaypalipn.aspx](https://qlm3.net/qlmdemo/qlmLicenseServer/qlmpaypalipn.aspx)
+  * notify\_url=[https://qlm4.net/QlmDemo/QlmLicenseServerNetCore/api/PayPalIpn/notify](https://qlm4.net/QlmDemo/QlmLicenseServerNetCore/api/PayPalIpn/notify)
 * Click **Create Button**
 
 ![mceclip1.png](https://support.soraco.co/hc/article_attachments/360081074911/mceclip1.png)
