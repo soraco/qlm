@@ -29,7 +29,15 @@ If you are migrating from QLM v1x to QLM v21 directly (bypassing v20), please re
   * The email template used to reset a password.
 * **QLM Customer Site, Register API call:** For security reasons, the QlmCustomerSite/Register method now requires authentication by default. Authentication is performed by specifying the `is_vendor`, `is_user`, and `is_pwd` arguments similarly to most HTTP API calls. For more details about QLM's basic authentication, [click here](https://docs.soraco.co/docs/how-to/how-to-define-the-user-password-associated-to-an-ecommerce-provider). You can revert back to the previous non authenticated approach by setting the server property customerSite/`registrationMethodRequiresAuthentication` to `false`.
 
-If you are&#x20;
+### New Requirements
+
+* The QLM Management Console now requires .NET 10 (requires Windows 10 or higher).
+* The QLM Management Console and the QLM Portal now reference DevExpress 26.1.6.
+* New License Server requirements:
+  * You must install the [.NET 10 Hosting Bundle ](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)10.0.14 or greater. **Please make sure to download the "Hosting Bundle".**
+  * You must install [Microsoft OLE DB Driver for SQL Server v19](https://learn.microsoft.com/en-us/sql/connect/oledb/download-oledb-driver-for-sql-server?view=sql-server-ver17)
+  * You must install [Visual C++ Redistributables for x86 and x64 (for Visual Studio 2017)](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170)
+  * [WebSocket Protocol ](../../qlm-license-server/how-to-install-the-qlm-license-server.md#websocket)must be enabled (required for the QLM Portal)
 
 ## New Features
 
