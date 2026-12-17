@@ -1,5 +1,9 @@
 # 🔊 Announcements
 
+{% content-ref url="whats-new-in-qlm-v21-and-upgrade-procedure/" %}
+[whats-new-in-qlm-v21-and-upgrade-procedure](whats-new-in-qlm-v21-and-upgrade-procedure/)
+{% endcontent-ref %}
+
 {% content-ref url="whats-new-in-qlm-v20-and-upgrade-procedure.md" %}
 [whats-new-in-qlm-v20-and-upgrade-procedure.md](whats-new-in-qlm-v20-and-upgrade-procedure.md)
 {% endcontent-ref %}
