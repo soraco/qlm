@@ -1,5 +1,9 @@
 # Trial Registration Method
 
+{% hint style="danger" %}
+**Important: This API should never be called from within your application**
+{% endhint %}
+
 ### QlmRegistration  <a href="#h_01hdm5wzxvd26qzx28grcvv5dk" id="h_01hdm5wzxvd26qzx28grcvv5dk"></a>
 
 QlmRegistration is a web service method that takes user information from the command line, generates a trial key for a given product and emails it to the user.
@@ -12,9 +16,23 @@ Example:
 
 {% code overflow="wrap" %}
 ```
-https://qlm4.net/qlmdemo/QlmCustomerSiteNetCore/qlmregistration/Register?is_productid=1&is_majorversion=1&is_minorversion=0&is_expduration=10
+https://qlm4.net/qlmdemo/QlmCustomerSiteNetCore/qlmregistration/Register?is_productid=1&is_majorversion=1&is_minorversion=0&is_expduration=10&is_vendor=xxx&is_user=xxx&is_pwd=xxx
 ```
 {% endcode %}
+
+### Authentication Security&#x20;
+
+For security reasons, the QlmCustomerSite/Register method now requires authentication by default. Authentication is performed by specifying the `is_vendor`, `is_user`, and `is_pwd` arguments similarly to most HTTP API calls. For more details about QLM's basic authentication view [How to define the user / password associated to an eCommerce provider](https://docs.soraco.co/docs/how-to/how-to-define-the-user-password-associated-to-an-ecommerce-provider).&#x20;
+
+It's also recommended to hide the url arguments as documented [here](../../how-to/how-to-hide-the-url-arguments-to-qlmcustomersite-pages.md).&#x20;
+
+You can revert back to the previous non authenticated approach by setting the server property customerSite/`registrationMethodRequiresAuthentication` to `false`.
+
+To set the `registrationMethodRequiresAuthentication`  server property go to **Manage Keys \ Sites \ Server Properties** and search for the property.&#x20;
+
+<figure><img src="../../.gitbook/assets/image (132).png" alt=""><figcaption></figcaption></figure>
+
+
 
 ### Product Related Arguments
 
