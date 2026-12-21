@@ -14,7 +14,10 @@ Make sure you NEVER  "**upload products** to the License Server" from the new sy
 
 * Make a backup of the following folder, **including subfolders**, on the old system:
   * %appdata%\Soraco\Quick License Manager
-  * %localappdata%\Soraco\_Technologies\_Inc\IsQuickLicenseMgr\*\_StrongName\_\<xxx>\w.x.y.z\user.config
+  * QLM v20+
+    * %localappdata%\Soraco\Quick License Manager
+  * QLM v19-
+    * %localappdata%\Soraco\_Technologies\_Inc\IsQuickLicenseMgr\*\_StrongName\_\<xxx>\w.x.y.z\user.config
 * Copy the backed-up files from the old system to the corresponding location on the new system.
 * Edit the %appdata%\Soraco\Quick License Manager\profiles.xml file in a text editor (_this step is not needed if you're running the latest version of QLM)_
   * Locate the entries productsFile, queriesFile and emailTemplatesFolder
